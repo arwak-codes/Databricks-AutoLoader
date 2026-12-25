@@ -33,7 +33,7 @@ mycontainer/ \
     │       └── 0/ \
     │           └── rocksdb/ \
     │ \
-    └── data/ \
+    └── data/
 
 ## ⚙️ Implementation
 ### 1. Configure Auto Loader
